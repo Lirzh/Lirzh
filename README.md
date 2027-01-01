@@ -46,10 +46,10 @@ Operation and Maintenance 🔧 | Open Source Hardware 💻 | 3D Printing & Cutti
 
 ## 📕 &nbsp;**My Blog**
 <!-- BLOG-POST-LIST:START -->
+- [2026-我与拓竹](https://www.lirzh.top/posts/2026-bambu/)
 - [HMCL 简单指南](https://www.lirzh.top/posts/tools/hmcl/)
 - [中望3D Linux 简单指南](https://www.lirzh.top/posts/tools/zw3d/)
 - [Hydro 系列 - Raid 简单指南](https://www.lirzh.top/posts/tools/raid/raid/)
-- [从 VSCode 到 Trae：我的 IDE 迁移笔记](https://www.lirzh.top/posts/recommend/trae-ide/)
 - [VoiceHub 推荐](https://www.lirzh.top/posts/recommend/voicehub/)
 <!-- BLOG-POST-LIST:END -->
 
